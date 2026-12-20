@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study R)",
-  "description": "This dataset is Study R of bigP3BCI, a large open P300-based brain-computer interface collection. It contains 32-channel EEG recordings from 20 participants with ALS over two sessions each, using 9x8 multi-face speller paradigms with target and non-target visual stimuli. The data are formatted in BIDS with HED event annotations, making them ready for machine learning and BCI benchmarking.",
-  "methods_description": "EEG was recorded at 256 Hz from 32 channels in a standard 10-20 montage with a g.USBamp (g.tec) amplifier. Participants used a P300 speller with a 9x8 character grid and multi-face stimuli, with online feedback. Events were labeled Target or NonTarget, and the trial interval was 0-1.0 s.",
+  "description": "This dataset contains P300-based brain-computer interface EEG recordings from Study R of bigP3BCI, in which 20 participants used 9x8 multi-face speller paradigms across two sessions. Recordings were acquired with a 32-channel g.USBamp system at 256 Hz, with target and non-target stimulus events annotated using HED. It is a BIDS-formatted derivative of the PhysioNet bigP3BCI collection and is intended for machine-learning-ready P300 speller research.",
+  "methods_description": "EEG was recorded from 32 channels (standard 10-20 montage) with a g.USBamp amplifier (g.tec) at 256 Hz in a laboratory setting. Participants completed a P300 speller task with a 9x8 character grid and multi-face stimuli, with online feedback. Epochs spanned 0-1.0 s after stimulus onset, with calibration followed by testing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,10 +37,10 @@
       "term": "speller"
     },
     {
-      "term": "amyotrophic lateral sclerosis"
+      "term": "event-related potentials"
     },
     {
-      "term": "event-related potentials"
+      "term": "visual perception"
     }
   ],
   "related_identifiers": [
@@ -76,17 +76,19 @@
     "eeg"
   ],
   "sizes": [
-    "6.57 GB (961 files)"
+    "9.16 GB (1921 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "be16e4bb67b060f27abe9fd6aae4c1e2a7100ca060d546b868c3f67ebe7eb2c3"
+  "source_hash": "baad7b8a02d800c5e53f7de2c9f1615906d8cc63e84c5f2cd14cf404b36f6e3d"
 }
